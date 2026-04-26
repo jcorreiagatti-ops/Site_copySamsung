@@ -1,0 +1,13 @@
+*{
+    background-image: url(https://i.pinimg.com/736x/9c/c4/01/9cc4010fc0412cf76a71125b534fc04b.jpg);
+    background-size: cover;
+}
+body{
+    background: linear-gradient(95deg, #353A5F,#9EBAF3);
+}
+nav{
+    
+}
+.nav-link{
+    font-family:'Outfit', sans-serif ;
+}
